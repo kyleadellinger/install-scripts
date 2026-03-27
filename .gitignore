@@ -2,3 +2,7 @@ secret
 localhack
 .venv
 scratch-tests
+*.tar.gz
+*.gz
+*.zip
+*.deb
